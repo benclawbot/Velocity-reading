@@ -1,4 +1,4 @@
-![Velocity](assets/velocity-banner.svg)
+![Velocity](assets/project-house-research-hero.webp)
 
 # Velocity — English Reading Fluency
 
